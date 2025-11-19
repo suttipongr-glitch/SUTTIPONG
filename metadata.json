@@ -1,0 +1,5 @@
+{
+  "name": "FinFic - AI BL Novel Generator",
+  "description": "An AI-powered application designed for creating romantic Boys' Love (Yaoi) novels. It generates plot outlines, full chapter content, and custom cover art based on user prompts.",
+  "requestFramePermissions": []
+}
